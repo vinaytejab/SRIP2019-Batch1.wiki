@@ -8,8 +8,8 @@
 
 **Issues/Challenges:** No.
 
-**Targets Achieved:** Finished with the first project and moved on the next project.
+**Targets Achieved:** Finished with the first project and moved on with the next project i.e making a dynamic quiz on comparator.
 
 **Technical Learnings:** HTML,CSS,Git and JavaScript Framework.
 
-**Behavioral Learnings:** Done with my first project on open source platform. Got better at communication skills and problem Solving.
+**Behavioral Learnings:** Done with my first project on Open source Platform. Got better at communication skills and problem Solving.
