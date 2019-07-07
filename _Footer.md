@@ -1,1 +1,1 @@
-### The Wiki contains Weekly Reports of the SRIP@IIITH 2019 project.
+### The Wiki contains Weekly Reports of SRIP@IIITH 2019 project.
